@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  fava:
+    image: yegle/fava:latest
+    container_name: accounide_fava
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      - FAVA_HOST=0.0.0.0
+    volumes:
+      - ./ledger:/data
+    command: fava /data/main.beancount

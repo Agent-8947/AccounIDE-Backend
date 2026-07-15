@@ -1,0 +1,39 @@
+option "title" "AccounIDE General Ledger"
+option "operating_currency" "UAH"
+
+; ------------------------------------------------------------------------------
+; Accounts
+; ------------------------------------------------------------------------------
+2026-01-01 open Assets:Bank:CurrentAccount UAH
+2026-01-01 open Liabilities:AccountsPayable UAH
+2026-01-01 open Assets:AccountsReceivable UAH
+2026-01-01 open Income:Sales UAH
+2026-01-01 open Expenses:Operations UAH
+
+; ID: bc88772a-0d4b-4291-b247-c705112aae3c
+2026-07-14 * "Counterparty" "Оплата по счету №12 от 10.07.2026 за услуги разработки. Без НДС."
+  document: "Акт надання послуг"
+  tax_code: "ст. 138 ПКУ"
+  Liabilities:AccountsPayable    150000.00 UAH
+  Assets:Bank:CurrentAccount   -150000.00 UAH
+
+; ID: f35bbd89-0dd8-4264-895c-6576772390ec
+2026-07-14 * "Counterparty" "Оплата услуг связи за июль 2026, в т.ч. НДС 20%"
+  document: "Акт надання послуг"
+  tax_code: "ст. 138 ПКУ"
+  Liabilities:AccountsPayable    50000.00 UAH
+  Assets:Bank:CurrentAccount   -50000.00 UAH
+
+; ID: c007ed5b-e95d-4f76-92af-810bcebf4f5c
+2026-07-14 * "Counterparty" "Оплата по счету №12 от 10.07.2026 за услуги разработки. Без НДС."
+  document: "documents/generated/akt_AF16320D.html"
+  tax_code: "ст. 138 ПКУ"
+  Liabilities:AccountsPayable    150000.00 UAH
+  Assets:Bank:CurrentAccount   -150000.00 UAH
+
+; ID: 06680735-3822-45cf-be52-f8beff218af5
+2026-07-14 * "Counterparty" "Оплата услуг связи за июль 2026, в т.ч. НДС 20%"
+  document: "documents/generated/akt_547D55B2.html"
+  tax_code: "ст. 138 ПКУ"
+  Liabilities:AccountsPayable    50000.00 UAH
+  Assets:Bank:CurrentAccount   -50000.00 UAH

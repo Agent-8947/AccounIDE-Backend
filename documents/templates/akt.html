@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Акт надання послуг</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 40px; }
+        .header { text-align: center; font-weight: bold; font-size: 20px; margin-bottom: 30px; }
+        .details { margin-bottom: 20px; line-height: 1.6; }
+        .table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
+        .table th, .table td { border: 1px solid #000; padding: 10px; text-align: left; }
+        .footer { margin-top: 50px; display: flex; justify-content: space-between; }
+        .signature { border-top: 1px solid #000; width: 40%; text-align: center; padding-top: 10px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        АКТ НАДАННЯ ПОСЛУГ № {{ document_id }}<br>
+        від {{ date }}
+    </div>
+    <div class="details">
+        <strong>Виконавець:</strong> ТОВ "AccounIDE Solutions"<br>
+        <strong>Замовник:</strong> {{ counterparty }}<br>
+        <strong>Підстава:</strong> Договір про надання послуг
+    </div>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>№</th>
+                <th>Найменування послуг</th>
+                <th>Одиниця виміру</th>
+                <th>Кількість</th>
+                <th>Ціна (ГРН)</th>
+                <th>Сума (ГРН)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>{{ description }}</td>
+                <td>послуга</td>
+                <td>1</td>
+                <td>{{ amount }}</td>
+                <td>{{ amount }}</td>
+            </tr>
+        </tbody>
+    </table>
+    <div style="text-align: right; font-weight: bold;">
+        Загальна сума без ПДВ: {{ amount }} ГРН<br>
+        ПДВ: 0.00 ГРН<br>
+        Разом до сплати: {{ amount }} ГРН
+    </div>
+    <div class="footer">
+        <div class="signature">Від Виконавця</div>
+        <div class="signature">Від Замовника</div>
+    </div>
+</body>
+</html>
